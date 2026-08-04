@@ -95,3 +95,5 @@ simon-says-game/
 ## ⭐ Note
 
 This project was created as a mini project to practice JavaScript concepts and improve problem-solving skills.
+
+// add new feature - button
