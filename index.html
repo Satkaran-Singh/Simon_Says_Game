@@ -1,26 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simon Says Game</title>
-    <link rel="stylesheet" href="style.css">
+
+    <title>Simon Says | Memory Challenge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/common.css">
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
+
 <body>
-    <h1>Simon Says Game</h1>
-    <h2>Press any key to start</h2>
-    <h3>Highest Score = 0</h3>
-    <div class="btn-container">
-        <div class="line-one">
-            <div class="btn red" id="red" type="button"></div>
-            <div class="btn yellow" id="yellow" type="button"></div>
+
+    <!-- Shared Navbar -->
+    <div id="navbar-container"></div>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">🎮 THE ULTIMATE MEMORY CHALLENGE</span>
+
+                <h1>
+                    TEST YOUR<br>
+                    <span>MEMORY.</span><br>
+                    BEAT YOUR<br>
+                    <span>BEST.</span>
+                </h1>
+
+                <p>
+                    Watch the colours, remember the sequence, and challenge
+                    your brain. How far can your memory take you?
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="game.html" class="primary-btn">Play Now →</a>
+                    <a href="instructions.html" class="secondary-btn">How to Play</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>4</h3>
+                        <p>Colour Buttons</p>
+                    </div>
+
+                    <div>
+                        <h3>∞</h3>
+                        <p>Levels to Challenge</p>
+                    </div>
+
+                    <div>
+                        <h3>1</h3>
+                        <p>Memory Challenge</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Game Preview -->
+            <div class="hero-visual">
+
+                <div class="game-preview">
+
+                    <div class="preview-header">
+                        <span>MEMORY CHALLENGE</span>
+                        <span class="live-dot">● LIVE</span>
+                    </div>
+
+                    <h2>SIMON SAYS</h2>
+
+                    <p class="preview-subtitle">Remember the sequence!</p>
+
+                    <div class="preview-grid">
+                        <div class="preview-btn red"></div>
+                        <div class="preview-btn yellow"></div>
+                        <div class="preview-btn green"></div>
+                        <div class="preview-btn purple"></div>
+                    </div>
+
+                    <div class="preview-footer">
+                        <span>🧠 Train your brain</span>
+                        <span>★ Have fun</span>
+                    </div>
+
+                </div>
+
+                <div class="floating-card">
+                    <span>🧠</span>
+                    <div>
+                        <h4>Memory Mode</h4>
+                        <p>Challenge yourself!</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Features Section -->
+    <section class="features">
+
+        <div class="section-heading">
+            <span>WHY PLAY SIMON SAYS?</span>
+            <h2>More Than Just A Game.</h2>
+            <p>A fun way to challenge your memory and concentration.</p>
         </div>
-        <div class="line-two">
-            <div class="btn green" id="green" type="button"></div>
-            <div class="btn purple" id="purple" type="button"></div>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <span>🧠</span>
+                <h3>Boost Your Memory</h3>
+                <p>Remember increasingly longer sequences of colours.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🎯</span>
+                <h3>Improve Focus</h3>
+                <p>Pay attention to every flash and follow the sequence.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🏆</span>
+                <h3>Beat Your Record</h3>
+                <p>Keep challenging yourself to reach a new high score.</p>
+            </div>
+
         </div>
-        
-    </div>
-    <script src="app.js"></script>
+
+    </section>
+
+
+    <!-- Shared Footer -->
+    <div id="footer-container"></div>
+
+    <script src="JS/navbar.js"></script>
+    <script src="JS/footer.js"></script>
 </body>
 </html>

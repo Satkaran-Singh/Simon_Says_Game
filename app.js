@@ -45,7 +45,7 @@ function checkAns(idx){
     //console.log("Current level : ", level);
     if(gameSeq[idx] == userSeq[idx]){
         if(userSeq.length == gameSeq.length){
-            setTimeout(levelup(),1000);
+            setTimeout(levelup,1000);
         }
     }else{
         if(level > high){

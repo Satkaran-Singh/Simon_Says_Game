@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Play Game | Simon Says</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/common.css">
+    <link rel="stylesheet" href="CSS/game.css">
+</head>
+
+<body>
+
+    <!-- Shared Navbar -->
+    <div id="navbar-container"></div>
+
+
+    <!-- Game Section -->
+    <main class="game-section">
+
+        <div class="game-heading">
+
+            <span class="section-tag">🎮 MEMORY CHALLENGE</span>
+
+            <h1>Let's Play <span>Simon Says!</span></h1>
+
+            <p>
+                Watch the sequence carefully and repeat it correctly.
+                How far can you go?
+            </p>
+
+        </div>
+
+
+        <!-- Score Cards -->
+        <div class="score-container">
+
+            <div class="score-card">
+                <span>🎯 CURRENT LEVEL</span>
+                <h2 id="level">0</h2>
+            </div>
+
+            <div class="score-card">
+                <span>🏆 HIGHEST SCORE</span>
+                <h2 id="high-score">0</h2>
+            </div>
+
+        </div>
+
+
+        <!-- Game Status -->
+        <div class="game-status">
+            <h3 id="game-message">Ready to Play?</h3>
+            <p id="game-submessage">Press the Start Game button when you're ready.</p>
+        </div>
+
+
+        <!-- Game Buttons -->
+        <div class="game-board">
+
+            <button class="btn red" id="red" aria-label="Red button"></button>
+
+            <button class="btn yellow" id="yellow" aria-label="Yellow button"></button>
+
+            <button class="btn green" id="green" aria-label="Green button"></button>
+
+            <button class="btn purple" id="purple" aria-label="Purple button"></button>
+
+        </div>
+
+
+        <!-- Game Controls -->
+        <div class="game-controls">
+
+            <button id="start-btn" class="start-btn">
+                ▶ Start Game
+            </button>
+
+            <button id="restart-btn" class="restart-btn">
+                ↻ Restart
+            </button>
+
+            <button id="sound-btn" class="sound-btn">
+                🔊 Sound ON
+            </button>
+
+        </div>
+
+        <!-- Quick Instructions -->
+        <div class="quick-instructions">
+
+            <h3>How to Play?</h3>
+
+            <div class="quick-steps">
+
+                <div>
+                    <span>👀</span>
+                    <p>Watch the flashing colours.</p>
+                </div>
+
+                <div>
+                    <span>🧠</span>
+                    <p>Remember the sequence.</p>
+                </div>
+
+                <div>
+                    <span>👆</span>
+                    <p>Repeat the same sequence.</p>
+                </div>
+
+            </div>
+
+            <a href="instructions.html">Read Complete Instructions →</a>
+
+        </div>
+
+        <!-- Game Over Popup -->
+
+        <div class="modal-overlay" id="game-over-modal">
+
+            <div class="modal-box">
+
+                <div class="trophy-icon">🏆</div>
+
+                <span class="modal-tag">GAME COMPLETED</span>
+
+                <h2 id="modal-title">Game Over!</h2>
+
+                <p id="modal-message">
+                    Great effort! Keep practising.
+                </p>
+
+                <div class="modal-scores">
+
+                    <div class="modal-score-card">
+                        <span>YOUR SCORE</span>
+                        <h3 id="final-score">0</h3>
+                    </div>
+
+                    <div class="modal-score-card">
+                        <span>BEST SCORE</span>
+                        <h3 id="final-high-score">0</h3>
+                    </div>
+
+                </div>
+
+                <p id="new-record" class="new-record">
+                    🎉 Congratulations! New High Score!
+                </p>
+
+                <button id="modal-play-again" class="modal-play-btn">
+                    ↻ Play Again
+                </button>
+
+                <a href="index.html" class="home-btn">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+   <!-- Shared Footer -->
+    <div id="footer-container"></div>
+
+
+    <script src="JS/navbar.js"></script>
+    <script src="JS/game.js"></script>
+    <script src="JS/footer.js"></script>
+
+</body>
+</html>

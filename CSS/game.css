@@ -1,0 +1,531 @@
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b0d19;
+    color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================
+   GAME SECTION
+========================= */
+
+.game-section {
+    min-height: calc(100vh - 145px);
+    padding: 55px 20px 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* =========================
+   GAME HEADING
+========================= */
+
+.game-heading {
+    text-align: center;
+}
+
+.section-tag {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 30px;
+    background: rgba(139, 92, 246, 0.12);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    color: #b7a3ff;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.game-heading h1 {
+    font-size: 36px;
+    margin: 18px 0 10px;
+}
+
+.game-heading h1 span {
+    color: #9675ff;
+}
+
+.game-heading p {
+    color: #a5a9bb;
+    font-size: 13px;
+}
+
+
+/* =========================
+   SCORE CARDS
+========================= */
+
+.score-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 35px 0 25px;
+}
+
+.score-card {
+    min-width: 170px;
+    padding: 17px 25px;
+    text-align: center;
+    background: #171b2e;
+    border: 1px solid #30344b;
+    border-radius: 13px;
+}
+
+.score-card span {
+    font-size: 10px;
+    color: #a5a9bb;
+    letter-spacing: 1px;
+}
+
+.score-card h2 {
+    color: #b49cff;
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   GAME STATUS
+========================= */
+
+.game-status {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.game-status h3 {
+    font-size: 19px;
+}
+
+.game-status p {
+    color: #9298ae;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+
+/* =========================
+   GAME BOARD
+========================= */
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(2, 135px);
+    gap: 17px;
+    padding: 20px;
+    background: #171b2e;
+    border: 1px solid #30344b;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.btn {
+    height: 135px;
+    width: 135px;
+    border: 4px solid rgba(255, 255, 255, 0.1);
+    border-radius: 23px;
+    cursor: pointer;
+    transition: transform 0.15s, filter 0.15s, box-shadow 0.15s;
+}
+
+.red {
+    background: #f05268;
+}
+
+.yellow {
+    background: #f7bb48;
+}
+
+.green {
+    background: #36c994;
+}
+
+.purple {
+    background: #8765ef;
+}
+
+
+/* Game animations */
+
+.btn:active {
+    transform: scale(0.94);
+}
+
+.btn.flash {
+    filter: brightness(1.8);
+    box-shadow: 0 0 35px rgba(255, 255, 255, 0.65);
+    transform: scale(1.04);
+}
+
+.btn.userflash {
+    filter: brightness(1.5);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+    transform: scale(0.96);
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   GAME CONTROLS
+========================= */
+
+.game-controls {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.start-btn,
+.restart-btn {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn {
+    background: #7654ed;
+    color: white;
+}
+
+.start-btn:hover {
+    background: #6240d8;
+    transform: translateY(-3px);
+}
+
+.restart-btn {
+    background: #252a40;
+    color: #ffffff;
+    border: 1px solid #41445a;
+}
+
+.restart-btn:hover {
+    background: #343a55;
+}
+
+
+/* =========================
+   QUICK INSTRUCTIONS
+========================= */
+
+.quick-instructions {
+    margin-top: 55px;
+    text-align: center;
+}
+
+.quick-instructions h3 {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.quick-steps {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.quick-steps div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #a5a9bb;
+    font-size: 12px;
+}
+
+.quick-steps span {
+    font-size: 20px;
+}
+
+.quick-instructions > a {
+    display: inline-block;
+    margin-top: 22px;
+    color: #a88fff;
+    font-size: 12px;
+}
+
+.quick-instructions > a:hover {
+    color: white;
+}
+
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .help-btn {
+        padding: 9px 13px;
+    }
+
+    .game-heading h1 {
+        font-size: 27px;
+    }
+
+    .score-container {
+        gap: 10px;
+    }
+
+    .score-card {
+        min-width: 135px;
+        padding: 15px 10px;
+    }
+
+    .game-board {
+        grid-template-columns: repeat(2, 115px);
+        gap: 13px;
+    }
+
+    .btn {
+        height: 115px;
+        width: 115px;
+    }
+
+    .quick-steps {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    footer {
+        text-align: center;
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 380px) {
+
+    .game-board {
+        grid-template-columns: repeat(2, 100px);
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .btn {
+        width: 100px;
+        height: 100px;
+    }
+
+    .game-heading h1 {
+        font-size: 24px;
+    }
+}
+
+.sound-btn {
+    padding: 13px 20px;
+    border: 1px solid #41445a;
+    border-radius: 9px;
+    background: #252a40;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sound-btn:hover {
+    background: #343a55;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   GAME OVER MODAL
+========================= */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+
+    padding: 20px;
+    backdrop-filter: blur(6px);
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 35px 30px;
+
+    text-align: center;
+
+    background: #171b2e;
+    border: 1px solid #41445a;
+    border-radius: 22px;
+
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.5);
+
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+.trophy-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.modal-tag {
+    color: #a88fff;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.modal-box h2 {
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.modal-box > p {
+    color: #a5a9bb;
+    font-size: 13px;
+}
+
+.modal-scores {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+    margin: 30px 0 20px;
+}
+
+.modal-score-card {
+    flex: 1;
+
+    padding: 18px 10px;
+
+    background: #252a40;
+    border: 1px solid #41445a;
+    border-radius: 12px;
+}
+
+.modal-score-card span {
+    font-size: 10px;
+    color: #a5a9bb;
+}
+
+.modal-score-card h3 {
+    color: #b49cff;
+    font-size: 27px;
+    margin-top: 8px;
+}
+
+.new-record {
+    color: #f7bb48 !important;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.modal-play-btn {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #7654ed;
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal-play-btn:hover {
+    background: #6240d8;
+    transform: translateY(-2px);
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 20px;
+
+    color: #a88fff;
+    font-size: 13px;
+}
+
+.home-btn:hover {
+    color: white;
+}
+
+.quick-instructions > a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    color: #b49cff;
+    background: rgba(118, 84, 237, 0.12);
+    border: 1px solid rgba(118, 84, 237, 0.3);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.quick-instructions > a:hover {
+    background: #7654ed;
+    color: #ffffff;
+    transform: translateY(-2px);
+}

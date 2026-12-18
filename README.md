@@ -1,100 +1,102 @@
-# 🎮 Simon Says Game
+# Simon Says Game
 
-An interactive memory-based game built using **HTML, CSS, and JavaScript**, where players must repeat an increasingly complex sequence of colors.
+A browser-based memory game built using HTML, CSS and JavaScript. Watch the sequence of flashing colours and repeat it in the correct order. Each successful round adds another colour to the sequence.
 
----
+## 🎮 Live Demo
 
-## 🚀 Features
+[Play Simon Says Game](https://satkaran-singh.github.io/Simon_Says_Game/)
 
-* 🎲 Random color sequence generation
-* 📈 Level-based difficulty increase
-* 🎯 Real-time user input validation
-* ❌ Game over detection with restart option
-* 🏆 Highest score tracking (in-session)
-* ✨ Visual feedback using button animations
+## ✨ Features
 
----
+- **Interactive Gameplay:** Repeat randomly generated colour sequences.
+- **Increasing Difficulty:** Each level adds another step to the sequence.
+- **Score Tracking:** Displays current level and highest score.
+- **Persistent High Score:** Saves the highest score using Local Storage.
+- **Sound Effects:** Audio feedback for button interactions with an option to toggle sound.
+- **Game Over Popup:** Displays final score and high score with a Play Again option.
+- **Multiple Pages:** Home, How to Play, About and Play Game.
+- **Reusable Components:** Shared navbar and footer loaded dynamically using JavaScript.
+- **Responsive Design:** Layout adapts to different screen sizes.
 
 ## 🛠️ Technologies Used
 
-* **HTML** – Structure of the game
-* **CSS** – Styling, layout, and animations
-* **JavaScript** – Game logic, DOM manipulation, and event handling
+- HTML5
+- CSS3
+- JavaScript
+- Web Audio API
+- Local Storage
 
----
+## 🕹️ How to Play
 
-## 🎮 How to Play
-
-1. Press any key to start the game
-2. Watch the flashing color sequence carefully
-3. Repeat the same sequence by clicking the buttons
-4. Each correct round increases the level and adds a new color
-5. The game ends when a wrong button is pressed
-
----
+1. Click the **Start Game** button.
+2. Watch the colour sequence carefully.
+3. Repeat the sequence by clicking the coloured buttons in the same order.
+4. Every successful round increases your level.
+5. One incorrect move ends the game.
+6. Try again and beat your highest score!
 
 ## 📁 Project Structure
 
+```text
+Simon_Says_Game/
+│
+├── components/
+│   ├── navbar.html
+│   └── footer.html
+│
+├── CSS/
+│   ├── common.css
+│   ├── style.css
+│   ├── instructions.css
+│   ├── about.css
+│   └── game.css
+│
+├── JS/
+│   ├── navbar.js
+│   ├── footer.js
+│   └── game.js
+│
+├── index.html
+├── instructions.html
+├── about.html
+└── game.html
 ```
-simon-says-game/
-│── index.html      # Game layout
-│── style.css       # Styling and animations
-│── app.js          # Game logic
-│── README.md
+
+## 💡 What I Learned
+
+While building this project, I practised:
+
+- DOM manipulation using JavaScript.
+- Event handling and game logic.
+- Arrays, random sequence generation and conditional logic.
+- Managing game states and user interactions.
+- Using Local Storage to save data.
+- Working with the Web Audio API.
+- Organising CSS into shared and page-specific styles.
+- Creating reusable HTML components using JavaScript Fetch API.
+- Building a multi-page website with a consistent design.
+
+## 🚀 Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Satkaran-Singh/Simon_Says_Game.git
 ```
 
----
+2. Open the project folder in VS Code.
 
-## ⚙️ How It Works
+3. Run `index.html` using the **Live Server** extension.
 
-* A random color is selected using JavaScript
-* The sequence is stored in an array (`gameSeq`)
-* User clicks are stored in another array (`userSeq`)
-* Both arrays are compared to validate the answer
-* If correct → next level
-* If wrong → game over
-
----
-
-## 🧠 Key Concepts Used
-
-* DOM Manipulation
-* Event Handling (`keypress`, `click`)
-* Arrays for sequence tracking
-* Random number generation
-* Basic game logic implementation
-
----
-
-## 📸 Screenshot
-
-👉 ![alt text](<Screenshot 2026-08-04 113154.png>)
-
----
-
-## 🌐 Live Demo
-
-👉 https://satkaran-singh.github.io/Simon_Says_Game/
----
-
-## 🔮 Future Improvements
-
-* 🔊 Add sound effects for each button
-* 💾 Store high score using localStorage
-* 📱 Improve mobile responsiveness
-* 🎨 Enhance UI/UX design
-
----
+A local development server is required because the navbar and footer components are loaded using JavaScript Fetch API.
 
 ## 👨‍💻 Author
 
 **Satkaran Singh**
 
+- GitHub: [Satkaran-Singh](https://github.com/Satkaran-Singh)
+- LinkedIn: [Satkaran Singh](https://www.linkedin.com/in/satkaran-singh/)
+
 ---
 
-## ⭐ Note
-
-This project was created as a mini project to practice JavaScript concepts and improve problem-solving skills.
-
-Let's enjoy the game!!!
-
+This project was built as part of my learning journey in web development, with a focus on practising JavaScript and improving frontend development skills.
